@@ -1,0 +1,350 @@
+body{
+    font-family: 'Segoe UI';
+    color: #E1E0E0;
+    text-shadow: none;
+}
+
+.ui-page { 
+    background:#1D1D1D;
+    color: #E1E0E0;
+    text-shadow: none;
+}
+
+.ui-content { 
+    background:#1D1D1D;
+    color: #E1E0E0;
+    text-shadow: none;
+}
+
+.ui-page .ui-header{
+    background-color: #313131;
+    color: #9E9E9E;
+    border: none;
+    text-shadow: none;
+}
+
+/*    NAVIGATION PANEL    */
+#Nav-panel{
+    background-color: #313131;
+    text-shadow: none;
+    color: #9E9E9E;
+    text-align: center;
+}
+
+#Nav-panel ul{
+    color: #9E9E9E;
+}
+
+#Nav-panel ul li a{
+    text-align: center;
+    color: #9E9E9E;
+    border: none;
+    border-bottom: #313131 solid 3px;
+    text-shadow: none;
+}
+
+#Nav-panel li a:hover{
+    border-bottom: #FE5862 solid 3px;
+}
+
+#Nav-panel li a.selected{
+    border-bottom: #FE5862 solid 3px;
+    color: #FE5862;
+}
+
+/*    HEADER   */
+.ui-page .ui-header .ui-btn{
+    border: none;
+}
+
+/*    HOMEPAGE    */
+/*Logo Banner*/
+#Logobanner{
+    text-align: center;
+}
+.link{
+    font-family: 'Lemon/Milk';
+    text-decoration: none;
+    font-size: 12px;
+}
+/*Events Grid Layout*/
+/*category buttons*/
+.ui-btn-c{
+    font-family: 'Lemon/Milk';
+    text-decoration: none;
+    font-size: 12px;
+    max-width: fit-content;
+    border-radius: 10%;
+    max-height: 10px;
+    color: #E1E0E0 !important;
+    background-color: #FE5862 !important;
+    border: none;
+    text-shadow: none;
+}
+/*calendar icon*/
+.calendar{
+    padding-right: 5%;
+}
+
+/*date and time*/
+.grid-2 .ui-block-b{
+    max-width: fit-content;
+    margin-top: -20px;
+}
+
+/* align on bigger screen */
+@media screen and (min-width: 700px){
+/*calendar and date+time move slightly to the right*/
+.grid-2{
+    margin-left: 10%;
+}
+/*button move slightly to the right*/
+.ui-block-a .ui-btn-c, .ui-block-b .ui-btn-c, .ui-block-c .ui-btn-c{
+    margin-left: 10%;
+}
+
+/*align all text to the left*/
+.grid-1{
+    text-align: left;
+}
+
+/*move text slightly to the right*/
+.grid-1 h3{
+    margin-left: 10%;
+}
+}
+
+/*   on smaller screen   */
+@media screen and (max-width: 600px) {
+    /* align center for calendar */
+    .grid-2 .ui-block-a{
+        text-align: center;
+        margin: 0 auto;
+    }
+
+    /* align center for date+time */
+    .grid-2 .ui-block-b{
+        text-align: center;
+        margin: 0 auto;
+    }
+    
+    /*align button to center*/
+    .grid-1 .ui-btn-c{
+        margin: 0 auto;
+    }
+    /*align all text to center inside the event grid*/
+    .grid-1{
+        text-align: center;
+    }
+}
+
+/* Merch */
+a.merch-shirt{
+    background-color: #AE73A9 !important;
+    font-family: 'Lemon/Milk';
+    border: none !important;
+    text-shadow: none !important;
+    color: #E1E0E0 !important;
+    border-top-left-radius: 25px !important; 
+    padding: 5% 0% 5% 10%;
+    font-size: 16px;
+}
+
+a.merch-hats{
+    background-color: #7B417B !important;
+    font-family: 'Lemon/Milk';
+    border: none !important;
+    text-shadow: none !important;
+    color: #E1E0E0 !important;
+    padding: 5% 0% 5% 10%;
+    font-size: 16px;
+}
+
+a.merch-acce{
+    background-color: #461A3E !important;
+    font-family: 'Lemon/Milk';
+    border: none !important;
+    text-shadow: none !important;
+    color: #E1E0E0 !important;
+    padding: 5% 0% 5% 10%;
+    font-size: 16px;
+}
+/*    EVENTS    */
+.event-cat-1{
+    text-align: center;
+    padding: 0 1% 0 2%;
+}
+.event-grid-cat{
+    text-align: center;
+    margin-top: 10px;
+}
+.event-grid-cat img{
+    padding: 0 1% 2% 1%;
+}
+
+/*    EVENTS LIST    */
+.search-bar{
+    background-color: #313131 !important;
+    border: #313131 !important;
+    text-shadow: none !important;
+    color: #9E9E9E !important;
+    background: #313131 !important;
+}
+
+/*    GALLERY   */
+.galleryblock{
+    text-align: center;
+    margin-top: 10px;
+}
+
+.galleryblock img{
+    margin: 0;
+    padding: 0;
+}
+
+/*    STORE    */
+.store-merch li a{
+    height: 100px;
+    font-size: 40px;
+    padding-top: 20px;
+}
+
+.store-merch li a:hover{
+    opacity: 0.5;
+}
+
+#store h4{
+    text-align: center;
+}
+
+/*    ABOUT US    */
+#Aboutus .ui-grid-a{
+    text-align: center;
+}
+
+/*    SPONSORS    */
+#Sponsors .ui-grid-a{
+    text-align: center;
+}
+
+/*    CONTACT US    */
+/*center everything*/
+#Contactus{
+    text-align: center;
+}
+
+.details{
+    margin-left: 28%;
+    color: #9E9E9E;
+}
+/*space in between details*/
+.details .flex{
+    padding-bottom: 10px;
+}
+/*flex*/
+.flex{
+    display: flex;
+}
+/*space between image and text*/
+.details .flex img{
+    padding-right: 10px;
+}
+/*position the text a bit lower*/
+.details p{
+    margin-top: 2px;
+}
+
+/*form*/
+.contactinput{
+    background-color: #461A3E;
+}
+/*submit button*/
+.submit{
+    background-color: #FE5862 !important;
+    color: #E1E0E0 !important;
+    text-shadow: none !important;
+    border: none;
+}
+
+.submit:hover{
+    opacity: 0.9;
+}
+
+/*    FOOTER    */
+.ui-page .ui-footer{
+    background-color: #313131;
+    color: #9E9E9E;
+    border: none;
+    text-shadow: none;
+    text-align: center;
+}
+
+.ui-footer .sitemap a{
+    border: none;
+    text-shadow: none;
+    background-color: #313131 !important;
+    color: #9E9E9E !important;
+    height: 6px;
+}
+
+.ui-footer a{
+    border: none;
+    background-color: #313131 !important;
+}
+
+.social{
+    display: flex;
+    margin-left: 33%;
+}
+
+
+.social img{
+    padding: 0 5% 5% 0;
+}
+
+/*   SHIRT-VIEW   */
+#shirt-view h2{
+    text-align: center;
+}
+
+#shirt-view h5{
+    text-align: center;
+    color: #FE5862;
+    font-weight: 100;
+    font-size: large;
+    margin-top: -10px;
+}
+
+#shirt-view p{
+    text-align: center;
+    color: #9E9E9E;
+    margin-top: -20px;
+}
+
+/*popup*/
+#mypopup .ui-header{
+    background-color: #FE5862;
+    color: #E1E0E0;
+    width: 100%;
+}
+
+#mypopup p{
+    padding-top: 10px;
+    font-size: 20px !important;
+}
+
+
+/*   EVENT-VIEW   */
+#event-view h2{
+    text-align: center;
+}
+
+#event-view p{
+    text-align: center;
+    color: #9E9E9E;
+}
+
+#event-view .flex img{
+    padding-right: 20px;
+    margin-left: 10px;
+}

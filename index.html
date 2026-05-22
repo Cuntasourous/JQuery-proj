@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Warm Abode - Home & Co.</title>
+
+    <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css"/>
+    <script src="https://code.jquery.com/jquery-1.11.3.min.js"></script>
+    <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet"/>
+
+    
+    <link rel="stylesheet" href="Assets/style.css">
+</head>
+<body>
+
+<div data-role="page" id="home">
+
+    <!-- MOBILE TOP BAR -->
+    <div data-role="header" class="mobile-top-bar" data-position="fixed">
+        <h1>Warm Abode</h1>
+        <button class="hamburger"  id="menu-toggle">
+            &#9776;
+        </button>
+    </div>
+
+    <!-- MOBILE SIDEBAR -->
+    <div class="mobile-overlay"></div>
+
+    <div class="mobile-sidebar">
+        <button id="close-sidebar">✕</button>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#living-room">Living Room</a></li>
+            <li><a href="bedroom.html">Bedroom</a></li>
+            <li><a href="kitchen.html">Kitchen</a></li>
+            <li><a href="deals.html">Bathroom</a></li>
+            <li><a href="deals.html">Home Theater</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- DESKTOP HEADER -->
+    <header class="desktop-header">
+
+        <!-- Logo -->
+        <a href="#" class="logo-left">
+            <img src="Assets/images/logo.jpg">
+        </a>
+
+        <!-- Pill Navbar -->
+        <nav class="pill-nav-wrap" id="pillNav">
+            <div class="bubble" id="navBubble"></div>
+            <a href="#" class="nav-active" data-page="home">Home</a>
+            <a href="#" data-page="living">Living Room</a>
+            <a href="#" data-page="bedroom">Bedroom</a>
+            <a href="#" data-page="kitchen">Kitchen</a>
+            <a href="#" data-page="deals">Deals &amp; Sale</a>
+            <a href="#" data-page="reviews">Reviews</a>
+            <a href="#" data-page="about">About Us</a>
+        </nav>
+
+        <!-- Search + Contact in one pill -->
+        <div class="header-right">
+            <input type="text" id="desktop-search-input" placeholder="Search..."/>
+            <button class="search-icon-btn" id="desktop-search-btn">&#128269;</button>
+            <div class="divider"></div>
+            <a href="#" class="contact-btn">Contact</a>
+        </div>
+
+    </header>
+
+    <!-- PAGE CONTENT -->
+    <div data-role="content" class="page-content-wrap">
+
+        <div class="hero">
+            <div class="hero-content">
+               
+                <a href="#" class="hero-btn">Shop Now</a>
+            </div>
+        </div>
+
+        <div class="search-section">
+            <h2>What are you looking for?</h2>
+            <div class="search-wrap">
+                <input type="text" id="search-input" placeholder="Search sofas, lamps, rugs..."/>
+                <button id="search-btn">&#128269;</button>
+            </div>
+            <div id="search-results"></div>
+        </div>
+
+        <div class="banner-strip">
+            Summer Sale — Up to 40% off select items this week
+        </div>
+
+        <h2 class="section-title">Browse by Room</h2>
+        <div class="categories-grid">
+            <a href="#" class="category-card">
+                <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400&q=70" alt="Living Room"/>
+                <div class="card-label">Living Room</div>
+                <div class="card-sub">42 items</div>
+            </a>
+            <a href="#" class="category-card">
+                <img src="https://images.unsplash.com/photo-1505693314120-0d443867891c?w=400&q=70" alt="Bedroom"/>
+                <div class="card-label">Bedroom</div>
+                <div class="card-sub">38 items</div>
+            </a>
+            <a href="#" class="category-card">
+                <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400&q=70" alt="Kitchen"/>
+                <div class="card-label">Kitchen</div>
+                <div class="card-sub">29 items</div>
+            </a>
+            <a href="#" class="category-card">
+                <img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=400&q=70" alt="Deals"/>
+                <div class="card-label">Deals &amp; Sale</div>
+                <div class="card-sub">15 items</div>
+            </a>
+        </div>
+
+        <h2 class="section-title">Featured Picks</h2>
+        <div class="products-scroll">
+            <a href="#" class="product-card">
+                <img src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=300&q=70" alt="Sofa"/>
+                <div class="product-info">
+                    <div class="product-name">Rustic Sofa</div>
+                    <span class="product-price">$499</span><span class="product-old">$699</span>
+                </div>
+            </a>
+            <a href="#" class="product-card">
+                <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=300&q=70" alt="Chair"/>
+                <div class="product-info">
+                    <div class="product-name">Terracotta Chair</div>
+                    <span class="product-price">$229</span><span class="product-old">$310</span>
+                </div>
+            </a>
+            <a href="#" class="product-card">
+                <img src="https://images.unsplash.com/photo-1540574163026-643ea20ade25?w=300&q=70" alt="Lamp"/>
+                <div class="product-info">
+                    <div class="product-name">Floor Lamp</div>
+                    <span class="product-price">$89</span><span class="product-old">$120</span>
+                </div>
+            </a>
+            <a href="#" class="product-card">
+                <img src="https://images.unsplash.com/photo-1631679706909-1844bbd07221?w=300&q=70" alt="Rug"/>
+                <div class="product-info">
+                    <div class="product-name">Woven Rug</div>
+                    <span class="product-price">$159</span><span class="product-old">$220</span>
+                </div>
+            </a>
+            <a href="#" class="product-card">
+                <img src="https://images.unsplash.com/photo-1592078615290-033ee584e267?w=300&q=70" alt="Table"/>
+                <div class="product-info">
+                    <div class="product-name">Oak Coffee Table</div>
+                    <span class="product-price">$349</span><span class="product-old">$450</span>
+                </div>
+            </a>
+        </div>
+
+        <div class="testimonial-strip">
+            <div class="stars">★★★★★</div>
+            <p>"Warm Abode completely transformed my living room. The quality is outstanding and everything arrived beautifully packaged."</p>
+            <div class="reviewer">— Sara M., Bahrain</div>
+        </div>
+
+    </div>
+
+    <!-- MOBILE BOTTOM NAV -->
+    <div data-role="footer" data-position="fixed" class="mobile-footer-nav">
+        <div data-role="navbar">
+            <ul>
+                <li><a href="#" data-icon="home" class="ui-btn-active">Home</a></li>
+                <li><a href="#" data-icon="grid">Rooms</a></li>
+                <li><a href="#" data-icon="star">Deals</a></li>
+                <li><a href="#" data-icon="comment">Reviews</a></li>
+                <li><a href="#" data-icon="info">About</a></li>
+            </ul>
+        </div>
+    </div>
+
+</div>
+
+<!---------------------------- Living-room-page ------------------------>
+ <div data-role="page" id="living-room">
+
+    <!-- MOBILE TOP BAR -->
+    <div data-role="header" class="mobile-top-bar" data-position="fixed">
+        <h1>Warm Abode</h1>
+
+        <button class="hamburger living-toggle" id="menu-toggle">
+            &#9776;
+        </button>
+    </div>
+
+    <!-- MOBILE SIDEBAR -->
+    <div class="mobile-overlay"></div>
+
+    <div class="mobile-sidebar">
+
+        <button id="close-sidebar">✕</button>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#living-room">Living Room</a></li>
+            <li><a href="#bedroom">Bedroom</a></li>
+            <li><a href="#kitchen">Kitchen</a></li>
+            <li><a href="#deals">Deals & Sale</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+    </div>
+
+    <!-- DESKTOP HEADER -->
+    <header class="desktop-header">
+
+        <a href="#" class="logo-left">
+            <img src="Assets/images/logo.jpg">
+        </a>
+
+        <nav class="pill-nav-wrap" id="pillNavLiving">
+
+            <div class="bubble" id="navBubbleLiving"></div>
+
+            <a href="#home">Home</a>
+            <a href="#living-room" class="nav-active">Living Room</a>
+            <a href="#bedroom">Bedroom</a>
+            <a href="#kitchen">Kitchen</a>
+            <a href="#deals">Deals & Sale</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#about">About Us</a>
+
+        </nav>
+
+        <div class="header-right">
+            <input type="text" placeholder="Search living room items..."/>
+            <button class="search-icon-btn">&#128269;</button>
+
+            <div class="divider"></div>
+
+            <a href="#contact" class="contact-btn">Contact</a>
+        </div>
+
+    </header>
+
+    <!-- PAGE CONTENT -->
+    <div data-role="content" class="page-content-wrap">
+
+        <!-- HERO -->
+        <div class="room-hero living-room-hero">
+
+            <div class="hero-overlay-content">
+
+                <span class="hero-mini-text">
+                    Elegant Comfort Collection
+                </span>
+
+                <h1>
+                    Living Room Furniture
+                </h1>
+
+                <p>
+                    Timeless sofas, coffee tables, rugs, and decor designed
+                    to create warm and welcoming spaces.
+                </p>
+
+                <a href="#" class="hero-btn">
+                    Explore Collection
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- FILTERS -->
+        <div class="filter-section">
+
+            <h2 class="section-title">
+                Shop by Category
+            </h2>
+
+            <div class="filter-buttons">
+
+                <button class="filter-btn active-filter" data-filter="all">
+                    All
+                </button>
+
+                <button class="filter-btn" data-filter="sofas">
+                    Sofas
+                </button>
+
+                <button class="filter-btn" data-filter="tables">
+                    Tables
+                </button>
+
+                <button class="filter-btn" data-filter="lighting">
+                    Lighting
+                </button>
+
+                <button class="filter-btn" data-filter="decor">
+                    Decor
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- PRODUCTS -->
+        <div class="products-grid" id="living-products">
+
+            <!-- PRODUCT -->
+            <div class="room-product-card sofas">
+
+                <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&q=80">
+
+                <div class="room-product-info">
+
+                    <h3>Velvet Luxe Sofa</h3>
+
+                    <p>
+                        Soft velvet seating with modern wooden legs and
+                        minimalist styling.
+                    </p>
+
+                    <div class="room-price-wrap">
+
+                        <span class="room-price">$499</span>
+
+                        <span class="room-old-price">$699</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- PRODUCT -->
+            <div class="room-product-card tables">
+
+                <img src="https://images.unsplash.com/photo-1592078615290-033ee584e267?w=600&q=80">
+
+                <div class="room-product-info">
+
+                    <h3>Oak Coffee Table</h3>
+
+                    <p>
+                        Scandinavian-inspired oak table perfect for cozy
+                        interiors.
+                    </p>
+
+                    <div class="room-price-wrap">
+
+                        <span class="room-price">$349</span>
+
+                        <span class="room-old-price">$450</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- PRODUCT -->
+            <div class="room-product-card lighting">
+
+                <img src="https://images.unsplash.com/photo-1540574163026-643ea20ade25?w=600&q=80">
+
+                <div class="room-product-info">
+
+                    <h3>Modern Floor Lamp</h3>
+
+                    <p>
+                        Warm ambient lighting with matte brass detailing.
+                    </p>
+
+                    <div class="room-price-wrap">
+
+                        <span class="room-price">$89</span>
+
+                        <span class="room-old-price">$120</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- PRODUCT -->
+            <div class="room-product-card decor">
+
+                <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=600&q=80">
+
+                <div class="room-product-info">
+
+                    <h3>Textured Woven Rug</h3>
+
+                    <p>
+                        Neutral-toned woven rug for modern and warm spaces.
+                    </p>
+
+                    <div class="room-price-wrap">
+
+                        <span class="room-price">$159</span>
+
+                        <span class="room-old-price">$220</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- PRODUCT -->
+            <div class="room-product-card sofas">
+
+                <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&q=80">
+
+                <div class="room-product-info">
+
+                    <h3>Terracotta Accent Chair</h3>
+
+                    <p>
+                        Elegant curved seating with premium fabric upholstery.
+                    </p>
+
+                    <div class="room-price-wrap">
+
+                        <span class="room-price">$229</span>
+
+                        <span class="room-old-price">$310</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- PRODUCT -->
+            <div class="room-product-card decor">
+
+                <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?w=600&q=80">
+
+                <div class="room-product-info">
+
+                    <h3>Decorative Wall Mirror</h3>
+
+                    <p>
+                        Luxury circular mirror designed to brighten interiors.
+                    </p>
+
+                    <div class="room-price-wrap">
+
+                        <span class="room-price">$119</span>
+
+                        <span class="room-old-price">$160</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- PROMO BANNER -->
+        <div class="living-banner">
+
+            <div class="living-banner-content">
+
+                <h2>
+                    Refresh Your Space
+                </h2>
+
+                <p>
+                    Save up to 40% on selected living room furniture this week.
+                </p>
+
+                <a href="#" class="hero-btn">
+                    View Sale
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- TESTIMONIAL -->
+        <div class="testimonial-strip">
+
+            <div class="stars">
+                ★★★★★
+            </div>
+
+            <p>
+                "The living room collection completely transformed our home.
+                Beautiful quality and incredibly comfortable furniture."
+            </p>
+
+            <div class="reviewer">
+                — Layla A., Bahrain
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- MOBILE FOOTER -->
+    <div data-role="footer" data-position="fixed" class="mobile-footer-nav">
+
+        <div data-role="navbar">
+
+            <ul>
+
+                <li>
+                    <a href="#home" data-icon="home">
+                        Home
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#living-room" data-icon="grid" class="ui-btn-active">
+                        Living
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#deals" data-icon="star">
+                        Deals
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#reviews" data-icon="comment">
+                        Reviews
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#about" data-icon="info">
+                        About
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+    /* =====================
+       MAGIC BUBBLE NAV
+    ===================== */
+    var $nav      = null;
+    var $bubble   = null;
+    var $links    = null;
+    var $active   = null;
+
+    function initBubble() {
+    $nav    = $('#pillNav');
+    $bubble = $('#navBubble');
+    $links  = $nav.find('a');
+    $active = $links.filter('.nav-active').first();
+
+    // Make sure Home starts active + visible
+    $links.removeClass('nav-active nav-hover');
+    $active.addClass('nav-active');
+
+    // Position bubble immediately
+    $bubble.css('transition','none');
+    moveBubbleTo($active[0]);
+
+    setTimeout(function () {
+        $bubble.css(
+            'transition',
+            'left 0.32s cubic-bezier(.4,0,.2,1), width 0.32s cubic-bezier(.4,0,.2,1)'
+        );
+    }, 50);
+
+    // Hover
+$links.off('mouseenter').on('mouseenter', function () {
+
+    // keep active white
+    $links.removeClass('nav-hover');
+    $(this).addClass('nav-hover');
+
+    moveBubbleTo(this);
+});
+
+// Leave nav
+$nav.off('mouseleave').on('mouseleave', function () {
+
+    $links.removeClass('nav-hover');
+
+    // restore active link
+    $active.addClass('nav-active');
+
+    moveBubbleTo($active[0]);
+});
+
+
+    // Click
+    $links.off('click').on('click', function (e) {
+        e.preventDefault();
+
+        $links.removeClass('nav-active nav-hover');
+        $(this).addClass('nav-active');
+
+        $active = $(this);
+        moveBubbleTo(this);
+    });
+}
+
+    function moveBubbleTo(el) {
+        var navOffset = $nav.offset().left;
+        var elOffset  = $(el).offset().left;
+        var elWidth   = $(el).outerWidth();
+        var left      = elOffset - navOffset;
+        $bubble.css({ left: left + 'px', width: elWidth + 'px' });
+    }
+
+    /* Init after jQuery Mobile is ready */
+    $(document).ready(function () {
+    if ($(window).width() >= 768) {
+        initBubble();
+    }
+});
+
+
+
+    /* Re-init on resize */
+    $(window).on('resize', function(){
+        if ($(window).width() >= 768 && $bubble) {
+            moveBubbleTo($active ? $active[0] : $('#pillNav a.nav-active')[0]);
+        }
+    });
+
+    /* =====================
+       SEARCH
+    ===================== */
+    var products = [
+        { name: "Rustic Sofa",        category: "Living Room", price: "$499" },
+        { name: "Terracotta Chair",   category: "Living Room", price: "$229" },
+        { name: "Floor Lamp",         category: "Living Room", price: "$89"  },
+        { name: "Woven Area Rug",     category: "Living Room", price: "$159" },
+        { name: "Oak Coffee Table",   category: "Living Room", price: "$349" },
+        { name: "King Bed Frame",     category: "Bedroom",     price: "$599" },
+        { name: "Linen Duvet Set",    category: "Bedroom",     price: "$129" },
+        { name: "Bedside Lamp",       category: "Bedroom",     price: "$69"  },
+        { name: "Wooden Dresser",     category: "Bedroom",     price: "$449" },
+        { name: "Bar Stool Set",      category: "Kitchen",     price: "$189" },
+        { name: "Kitchen Island",     category: "Kitchen",     price: "$799" },
+        { name: "Hanging Pot Rack",   category: "Kitchen",     price: "$99"  },
+        { name: "Ceramic Vase",       category: "Decor",       price: "$45"  },
+        { name: "Wall Mirror",        category: "Decor",       price: "$119" },
+        { name: "Throw Blanket",      category: "Decor",       price: "$59"  }
+    ];
+
+    function doSearch(query) {
+        var $r = $('#search-results');
+        $r.empty();
+        if (!query || query.length < 2) return;
+        var hits = products.filter(function(p){
+            return p.name.toLowerCase().indexOf(query.toLowerCase()) !== -1 ||
+                   p.category.toLowerCase().indexOf(query.toLowerCase()) !== -1;
+        });
+        if (hits.length === 0) {
+            $r.append('<div class="no-results">No results found for "' + query + '"</div>');
+            return;
+        }
+        $.each(hits, function(i, item){
+            $r.append(
+                '<div class="search-result-item">' +
+                '<div><span class="r-name">' + item.name + '</span>' +
+                '<span class="r-cat">— ' + item.category + '</span></div>' +
+                '<span class="r-price">' + item.price + '</span>' +
+                '</div>'
+            );
+        });
+    }
+
+    $(document).on('keyup', '#search-input', function(){ doSearch($(this).val()); });
+    $(document).on('click', '#search-btn',   function(){ doSearch($('#search-input').val()); });
+
+    $(document).on('keyup', '#desktop-search-input', function(){
+        var q = $(this).val();
+        $('#search-input').val(q);
+        doSearch(q);
+        if (q.length > 1) $("html,body").animate({ scrollTop: $(".search-section").offset().top - 100 }, 300);
+    });
+    $(document).on('click', '#desktop-search-btn', function(){
+        var q = $('#desktop-search-input').val();
+        $('#search-input').val(q);
+        doSearch(q);
+        if (q.length > 1) $("html,body").animate({ scrollTop: $(".search-section").offset().top - 100 }, 300);
+    });
+
+    /* =====================
+    MOBILE SIDEBAR
+    ===================== */
+
+    $(".hamburger").click(function () {
+
+        $(".mobile-sidebar").addClass("active");
+        $(".mobile-overlay").addClass("active");
+
+    });
+
+    $("#close-sidebar, .mobile-overlay").click(function () {
+
+        $(".mobile-sidebar").removeClass("active");
+        $(".mobile-overlay").removeClass("active");
+
+    });
+
+    /* =====================
+    SWIPE SUPPORT
+    ===================== */
+
+    $("body").on("swiperight", function () {
+
+        $(".mobile-sidebar").addClass("active");
+        $(".mobile-overlay").addClass("active");
+
+    });
+
+    $("body").on("swipeleft", function () {
+
+        $(".mobile-sidebar").removeClass("active");
+        $(".mobile-overlay").removeClass("active");
+
+    });
+
+    /* =====================
+    LIVING ROOM FILTERS
+    ===================== */
+
+    $(document).on("click", ".filter-btn", function () {
+
+        $(".filter-btn").removeClass("active-filter");
+
+        $(this).addClass("active-filter");
+
+        var filter = $(this).data("filter");
+
+        if (filter === "all") {
+
+            $("#living-products .room-product-card").show();
+
+        } else {
+
+            $("#living-products .room-product-card").hide();
+
+            $("#living-products ." + filter).show();
+
+        }
+
+    });
+</script>
+
+</body>
+</html>
